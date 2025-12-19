@@ -37,3 +37,17 @@ System can run continuously without crashes or disconnections.
 Blockers:
 MQTT latency or disconnections.
 PLC hardware communication errors.
+
+
+## Issue 8 (Optional): Integrate GitHub Gist JSON Storage
+
+Description:
+Store PLC input/output states in a JSON file on GitHub Gist for remote monitoring.
+
+Definition of Done (DoD):
+Python backend updates Gist with PLC input states.
+Changes on Gist can be read by the frontend or other systems.
+
+Blockers:
+GitHub API rate limits.
+Authentication or network issues.
