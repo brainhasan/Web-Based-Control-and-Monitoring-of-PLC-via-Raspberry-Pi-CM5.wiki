@@ -1,7 +1,4 @@
-## Issue 1: Configure Buildroot for CM5
-
-Description:
-Install and configure Buildroot on the CM5 hardware platform. Ensure the environment is ready for building and deploying a minimal Linux system image with Python3 and networking utilities.
+## [Issue 1: Configure Buildroot for CM5](https://github.com/brainhasan/Web-Based-Control-and-Monitoring-of-PLC-via-Raspberry-Pi-CM5/issues/1)
 
 Definition of Done (DoD):
 Buildroot is successfully installed on the development machine.
