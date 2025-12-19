@@ -39,7 +39,7 @@ MQTT latency or disconnections.
 PLC hardware communication errors.
 
 
-## Issue 8 (Optional): Integrate GitHub Gist JSON Storage
+## Issue 8: Integrate GitHub Gist JSON Storage
 
 Description:
 Store PLC input/output states in a JSON file on GitHub Gist for remote monitoring.
