@@ -1,5 +1,8 @@
 ## [Issue 1: Configure Buildroot for CM5](https://github.com/brainhasan/Web-Based-Control-and-Monitoring-of-PLC-via-Raspberry-Pi-CM5/issues/1)
 
+Description:
+Install and configure Buildroot on the CM5 hardware platform. Ensure the environment is ready for building and deploying a minimal Linux system image with Python3 and networking utilities.
+
 Definition of Done (DoD):
 Buildroot is successfully installed on the development machine.
 Minimal Linux image can be built without errors.
@@ -9,8 +12,7 @@ Blockers:
 Missing dependencies on the host system.
 CM5 hardware not available or not connected.
 
-## Issue 2: Cross-compile and Deploy Linux Image
-
+## [Issue 2: Cross-compile and Deploy Linux Image](https://github.com/brainhasan/Web-Based-Control-and-Monitoring-of-PLC-via-Raspberry-Pi-CM5/issues/2)
 Description:
 Use Buildroot to cross-compile a Linux image and deploy it on the Raspberry Pi CM5. Verify that the system boots and basic networking is functional.
 
@@ -23,8 +25,7 @@ Blockers:
 Bootloader issues or improper image flashing.
 Missing kernel modules required for networking.
 
-
-## Issue 3: Install and Configure Mosquitto MQTT Broker
+## [Issue 3: Install and Configure Mosquitto MQTT Broker](https://github.com/brainhasan/Web-Based-Control-and-Monitoring-of-PLC-via-Raspberry-Pi-CM5/issues/3)
 
 Description:
 Install the Mosquitto MQTT broker on the CM5 to enable communication with the PLC.
@@ -39,7 +40,7 @@ Missing dependencies for Mosquitto.
 Firewall or networking issues preventing MQTT connections.
 
 
-## Issue 4: Test MQTT Communication with PLC
+## [Issue 4: Test MQTT Communication with PLC](https://github.com/brainhasan/Web-Based-Control-and-Monitoring-of-PLC-via-Raspberry-Pi-CM5/issues/4)
 
 Description:
 Verify that CM5 can publish and subscribe to topics with the Siemens LOGO! PLC via MQTT.
