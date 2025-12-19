@@ -1,4 +1,4 @@
-## Issue 5: Implement Python Scripts to Read PLC Inputs
+## [Issue 5: Implement Python Scripts to Read PLC Inputs](https://github.com/brainhasan/Web-Based-Control-and-Monitoring-of-PLC-via-Raspberry-Pi-CM5/issues/5)
 
 Description:
 Write Python scripts that subscribe to PLC MQTT topics and read input states.
@@ -11,7 +11,7 @@ Blockers:
 Incorrect topic names or payload format from PLC.
 Network issues between CM5 and PLC.
 
-## Issue 6: Implement Python Scripts to Control PLC Outputs
+## [Issue 6: Implement Python Scripts to Control PLC Outputs](https://github.com/brainhasan/Web-Based-Control-and-Monitoring-of-PLC-via-Raspberry-Pi-CM5/issues/6)
 
 Description:
 Develop Python scripts to send MQTT messages that control PLC outputs based on commands.
@@ -24,7 +24,7 @@ Blockers:
 Incorrect PLC configuration for output control.
 MqTT broker issues.
 
-## Issue 7: Test End-to-End Communication with PLC
+## [ Issue 7: Test End-to-End Communication with PLC](https://github.com/brainhasan/Web-Based-Control-and-Monitoring-of-PLC-via-Raspberry-Pi-CM5/issues/7)
 
 Description:
 Ensure that the Python backend can read inputs and control outputs successfully with the PLC.
@@ -38,8 +38,7 @@ Blockers:
 MQTT latency or disconnections.
 PLC hardware communication errors.
 
-
-## Issue 8: Integrate GitHub Gist JSON Storage
+## [Issue 8: Integrate GitHub Gist JSON Storage](https://github.com/brainhasan/Web-Based-Control-and-Monitoring-of-PLC-via-Raspberry-Pi-CM5/issues/8)
 
 Description:
 Store PLC input/output states in a JSON file on GitHub Gist for remote monitoring.
