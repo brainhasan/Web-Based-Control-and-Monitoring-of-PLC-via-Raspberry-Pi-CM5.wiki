@@ -76,11 +76,17 @@ The system enables users to remotely monitor and control PLC inputs and outputs 
 
 ---
 
-## Repository Structure
+### Repository Structure and Organization
 
-- **Buildroot Repository** – Linux image setup, packages  
-- **Backend Repository** – Python scripts for MQTT and PLC interface  
-- **Frontend Repository** – HTML/JS web interface  
+**Single repository used for:**
+
+Buildroot configuration
+
+Python backend
+
+Web frontend
+
+Documentation & Wiki
 
 ### Team Members & Roles
 
