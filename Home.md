@@ -81,7 +81,11 @@ The system enables users to remotely monitor and control PLC inputs and outputs 
 - **Buildroot Repository** – Linux image setup, packages  
 - **Backend Repository** – Python scripts for MQTT and PLC interface  
 - **Frontend Repository** – HTML/JS web interface  
-- Links to repositories to be added after creation
+
+### Team Members & Roles
+
+Hasan Edrees — Sole developer responsible for Buildroot image, backend MQTT integration, and web interface implementation
+
 
 ### References
 
