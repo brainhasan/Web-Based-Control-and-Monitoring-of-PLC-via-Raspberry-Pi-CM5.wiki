@@ -49,8 +49,8 @@ The system enables users to remotely monitor and control PLC inputs and outputs 
 
 - **Paho-MQTT – Python MQTT client**
 - **HiveMQ MQTT** services 
-- **HTML / CSS** – frontend web interface  
-- **GitHub Gist API** – to send real-time updates of PLC states  
+- ** JS** – frontend web interface  
+- **MQTT and websocket ** – to send real-time updates of PLC states  
 
 ### Previous Assignment Content
 
