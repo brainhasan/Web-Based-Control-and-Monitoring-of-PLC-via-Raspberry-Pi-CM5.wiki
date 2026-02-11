@@ -10,9 +10,7 @@ The video demonstrates the functionality of the industrial control system:
 
 2. MQTT Communication Flow: A demonstration of the bridge between the local Mosquitto broker on the CM5 and the HiveMQ Cloud broker.
 
-3. Hardware Interaction: * Real-time monitoring of Siemens LOGO! PLC input states.
-
-        Controlling PLC outputs directly from the web interface.
+3. Hardware Interaction: * Real-time monitoring of Siemens LOGO! PLC input states and Controlling PLC outputs directly from the web interface.
 
 4. Web Interface: Live state updates via WebSockets on the frontend.
 
