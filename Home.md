@@ -52,19 +52,6 @@ The system enables users to remotely monitor and control PLC inputs and outputs 
 - ** JS** – frontend web interface  
 - **MQTT and websocket ** – to send real-time updates of PLC states  
 
-### Previous Assignment Content
-
-- **Buildroot setup** – cross-compiling Linux images for Raspberry Pi  
-- **Running an application on startup** – using init scripts or systemd  
-
-### New Content Beyond Course
-
-- Use **Python as backend** to communicate with PLC and MQTT  
-- Connect the embedded system to the network for web access  
-- Use **MQTT** for communication between CM5 and PLC  
-- Run **MQTT broker** on the system to enable real-time input/output updates
-- Use of dual MQTT broker architecture (local + cloud) Integration of HiveMQ Cloud
-
 
 ### Functionality
 
@@ -82,7 +69,7 @@ Python backend
 
 Web frontend
 
-ocumentation & Wiki
+Documentation & Wiki
 
 ### Team Members & Roles
 Hasan Edrees — Sole developer responsible for Buildroot image, backend MQTT integration, and web interface implementation
